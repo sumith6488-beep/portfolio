@@ -1,0 +1,102 @@
+body {
+    background-color: #0f172a;
+    color: white;
+}
+
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background-color: #020617;
+}
+
+
+header h2 {
+    color: #38bdf8;
+}
+
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+
+/* HOME */
+.home {
+    display: flex;
+    gap: 700px;
+    align-items: center;
+    padding: 50px;
+}
+
+
+.home-text h1 {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+
+.home-img img {
+    border-radius: 50%;
+}
+
+
+/* SECTIONS */
+section {
+    padding: 40px;
+}
+
+
+h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    gap: 30px;
+}
+
+
+.skill-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 120px;
+}
+
+
+.skill-box img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+
+.skill-box p {
+    font-size: 14px;
+}
+
+
+/* PROJECTS */
+.project {
+    background: #1e293b;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
