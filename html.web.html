@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Studio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b1c;
+    color: white;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(10,15,40,0.8);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* Hero */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: radial-gradient(circle at 80% 30%, #33206b, #080b1c 60%);
+}
+
+.hero-content {
+    max-width: 550px;
+    animation: slide 1s ease;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #b8bfd4;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #6935d8;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 25px;
+    box-shadow: 0 0 40px #6d28d9;
+}
+
+/* About */
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    color: #aeb5cc;
+    margin-bottom: 40px;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #151a35;
+    padding: 35px 25px;
+    border: 1px solid #34345f;
+    border-radius: 20px;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #44258a66;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8bfd4;
+    line-height: 1.6;
+}
+
+/* Contact */
+.contact {
+    background: #111630;
+}
+
+.contact p {
+    color: #b8bfd4;
+    margin: 20px 0;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #929ab5;
+    background: #080b1c;
+}
+
+@keyframes slide {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Creative.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Create Your <span>Dream</span> Website</h1>
+        <p>
+            Welcome to our creative world.
+            We build beautiful, modern and
+            professional digital experiences.
+        </p>
+        <a href="#services" class="btn">Explore More →</a>
+    </div>
+
+    <img
+    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+    alt="Creative workspace">
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p class="section-text">
+        We create amazing digital experiences.
+    </p>
+    <p>
+        Our goal is to make every website beautiful,
+        creative and easy to use.
+    </p>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-text">What we offer</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🌐 Web Design</h3>
+            <p>Modern and attractive website designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Development</h3>
+            <p>Fast and responsive website development.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Creative Design</h3>
+            <p>Beautiful layouts with amazing colors.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's Connect!</h2>
+    <p>Have a project? Let's create something amazing.</p>
+    <a href="mailto:hello@example.com" class="btn">
+        Contact Us
+    </a>
+</section>
+
+<footer>
+    © 2026 Creative Studio. All Rights Reserved.
+</footer>
+
+</body>
+</html>
